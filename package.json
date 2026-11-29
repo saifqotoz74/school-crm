@@ -1,0 +1,8 @@
+{
+  "name": "school-crm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prescription dispensing register for a pharmacy. Node + Turso.",
+  "scripts": { "start": "node server.js", "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=22" }
+}
